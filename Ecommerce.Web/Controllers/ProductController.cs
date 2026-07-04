@@ -1,20 +1,22 @@
-﻿using Ecommerce.Web.Models;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
+using Ecommerce.Application.Interfaces;
+using Ecommerce.Application.DTOs;
+using System.Threading.Tasks;
 
 namespace Ecommerce.Web.Controllers
 {
     public class ProductController : Controller
     {
-        static List<ProductVM> products = new List<ProductVM>()
+        private readonly IProductService _productService;
+        public ProductController(IProductService productService)
         {
-            new ProductVM { Id = 1, Name = "Laptop", Price = 999.99, Stock = 10 },
-            new ProductVM { Id = 2, Name = "Smartphone", Price = 499.99, Stock = 20 },
-            new ProductVM { Id = 3, Name = "Headphones", Price = 199.99, Stock = 15 }
-        };
+            _productService = productService;
+        }
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
-            return View(products);
+           var products = await _productService.GetAllProducts();
+           return View(products);
         }
 
         public IActionResult Create()
@@ -24,24 +26,27 @@ namespace Ecommerce.Web.Controllers
 
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public IActionResult Create(ProductVM product)
+        public async Task<IActionResult> Create(Product product)
         {
-            if (product == null)
-            {
-                return BadRequest();
-            }
+            await _productService.AddProduct(product);
+            return RedirectToAction(nameof(Index));
+        }
 
-            if (!ModelState.IsValid)
-            {
-                // Return the same view so validation messages are shown.
-                return View(product);
-            }
-
-            var nextId = products.Any() ? products.Max(p => p.Id) + 1 : 1;
-            product.Id = nextId;
-            products.Add(product);
-
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Delete(int id)
+        {
+            await _productService.DeleteProduct(id);
             return RedirectToAction(nameof(Index));
         }
     }
 }
+
+
+
+
+
+
+
+
+

@@ -6,7 +6,6 @@ using System.Linq;
 using System.Threading.Tasks;
 using Ecommerce.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
-
 namespace Ecommerce.Persistance.Repositories
 {
     public class ProductRepository : IProductRepository

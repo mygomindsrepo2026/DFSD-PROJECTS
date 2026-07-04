@@ -1,15 +1,15 @@
-﻿using Ecommerce.Application.DTOs;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+﻿using System.Collections.Generic;
 using System.Threading.Tasks;
+using Ecommerce.Application.DTOs;
 
 namespace Ecommerce.Application.Interfaces
 {
     public interface IProductService
     {
-        void AddProduct(ProductDTO product);
-        List<ProductDTO> GetAllProducts();
+        Task<IEnumerable<Product>> GetAllProducts();
+        Task AddProduct(Product product);
+        Task DeleteProduct(int id);
+        Task<Product?> GetProductById(int id);
+        Task UpdateProduct(Product product);
     }
 }

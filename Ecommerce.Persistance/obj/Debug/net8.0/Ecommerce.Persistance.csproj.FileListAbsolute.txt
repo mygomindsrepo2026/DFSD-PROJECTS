@@ -15,3 +15,4 @@ C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0
 C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\refint\Ecommerce.Persistance.dll
 C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.pdb
 C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\ref\Ecommerce.Persistance.dll
+C:\Users\KannaBabu\source\repos\Ecommerce\Ecommerce.Persistance\obj\Debug\net8.0\Ecommerce.Persistance.sourcelink.json

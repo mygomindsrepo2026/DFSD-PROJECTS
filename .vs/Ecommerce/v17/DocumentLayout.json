@@ -3,56 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\models\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\models\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\models\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\models\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\ecommerce.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\ecommerce.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\dependencyinjection\\persistanceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\dependencyinjection\\persistanceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CCC4B5A-5896-4ED3-BB1B-AAE8D7E20A48}|Ecommerce.Web\\Ecommerce.Web.csproj|solutionrelative:ecommerce.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\configuration\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,46 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\configuration\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\ecommerce.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\ecommerce.persistance.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.persistance\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{543B69ED-6A60-450A-A2D9-C1A849E4E9B1}|Ecommerce.Persistance\\Ecommerce.Persistance.csproj|solutionrelative:ecommerce.persistance\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60435F83-0928-426A-835A-0A387FDAFF40}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60435F83-0928-426A-835A-0A387FDAFF40}|Ecommerce.Infrastructure\\Ecommerce.Infrastructure.csproj|solutionrelative:ecommerce.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.domain\\ecommerce.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5DC8B8DA-BF26-42A0-84F5-83C6646AFF21}|Ecommerce.Domain\\Ecommerce.Domain.csproj|solutionrelative:ecommerce.domain\\ecommerce.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|c:\\users\\kannababu\\source\\repos\\ecommerce\\ecommerce.application\\ecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{C9E6FF3E-CF4D-489C-9C3C-9C0A7D1BFAAE}|Ecommerce.Application\\Ecommerce.Application.csproj|solutionrelative:ecommerce.application\\ecommerce.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -110,85 +58,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Program.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Program.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Program.cs",
-              "RelativeToolTip": "Ecommerce.Web\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAwBcAAAAUAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Application\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "Ecommerce.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwEIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T14:01:16.283Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\appsettings.json",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\appsettings.json",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\appsettings.json",
-              "RelativeToolTip": "Ecommerce.Web\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-15T13:48:24.803Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CategoryVM.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Models\\CategoryVM.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Models\\CategoryVM.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Models\\CategoryVM.cs",
-              "RelativeToolTip": "Ecommerce.Web\\Models\\CategoryVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T13:48:13.696Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-22T13:42:40.033Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ProductVM.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Models\\ProductVM.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Models\\ProductVM.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Models\\ProductVM.cs",
-              "RelativeToolTip": "Ecommerce.Web\\Models\\ProductVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Application\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Ecommerce.Application\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswAkAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T13:48:00.812Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "Ecommerce.Web\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAAwCgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T13:47:23.099Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Views\\Product\\Create.cshtml",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Views\\Product\\Create.cshtml",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Views\\Product\\Create.cshtml",
-              "RelativeToolTip": "Ecommerce.Web\\Views\\Product\\Create.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAwAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-15T14:09:54.856Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-22T13:53:12.167Z"
             },
             {
               "$type": "Document",
@@ -198,14 +92,74 @@
               "RelativeDocumentMoniker": "Ecommerce.Web\\Views\\Product\\Index.cshtml",
               "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Views\\Product\\Index.cshtml",
               "RelativeToolTip": "Ecommerce.Web\\Views\\Product\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvy0AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-15T14:03:18.881Z",
+              "WhenOpened": "2026-06-22T13:46:50.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T13:38:51.054Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAArwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T13:38:51.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Program.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T13:37:38.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\appsettings.json",
+              "RelativeToolTip": "Ecommerce.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-22T13:37:28.122Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Ecommerce.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T13:37:17.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "CategoryController.cs",
               "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Controllers\\CategoryController.cs",
               "RelativeDocumentMoniker": "Ecommerce.Web\\Controllers\\CategoryController.cs",
@@ -213,229 +167,43 @@
               "RelativeToolTip": "Ecommerce.Web\\Controllers\\CategoryController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T13:47:37.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "ICategoryRepository.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\Interfaces\\ICategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:05:39.069Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Interfaces\\IProductService.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Application\\Interfaces\\IProductService.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Interfaces\\IProductService.cs",
-              "RelativeToolTip": "Ecommerce.Application\\Interfaces\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:42:43.044Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Application\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Services\\ProductService.cs",
-              "RelativeToolTip": "Ecommerce.Application\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:43:31.002Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-15T13:47:37.384Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Ecommerce.Web.csproj",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Ecommerce.Web.csproj",
-              "RelativeDocumentMoniker": "Ecommerce.Web\\Ecommerce.Web.csproj",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Web\\Ecommerce.Web.csproj",
-              "RelativeToolTip": "Ecommerce.Web\\Ecommerce.Web.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-10T14:09:38.668Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "PersistanceServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\DependencyInjection\\PersistanceServiceRegistration.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\DependencyInjection\\PersistanceServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\DependencyInjection\\PersistanceServiceRegistration.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\DependencyInjection\\PersistanceServiceRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:06:40.192Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ProductConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:06:16.947Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "CategoryConfiguration.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:06:26.63Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
               "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
               "RelativeToolTip": "Ecommerce.Persistance\\Repositories\\CategoryRepository.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwDgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:06:02.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-11T14:06:02.794Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Ecommerce.Persistance",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
-              "RelativeToolTip": "Ecommerce.Persistance\\Ecommerce.Persistance.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-11T13:58:08.636Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\Repositories\\ProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Configuration\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:05:52.451Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-11T14:06:16.947Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
-              "RelativeToolTip": "Ecommerce.Persistance\\Interfaces\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Ecommerce.Persistance\\Configuration\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T14:05:25.122Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProductDTO.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\DTOs\\ProductDTO.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Application\\DTOs\\ProductDTO.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\DTOs\\ProductDTO.cs",
-              "RelativeToolTip": "Ecommerce.Application\\DTOs\\ProductDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:43:12.414Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Infrastructure\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Ecommerce.Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBAAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:48:50.566Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Domain\\Entities\\Product.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Entities\\Product.cs",
-              "RelativeToolTip": "Ecommerce.Domain\\Entities\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:38:48.75Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Entities\\Category.cs",
-              "RelativeDocumentMoniker": "Ecommerce.Domain\\Entities\\Category.cs",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Entities\\Category.cs",
-              "RelativeToolTip": "Ecommerce.Domain\\Entities\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T13:38:59.165Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Ecommerce.Application.csproj",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Ecommerce.Application.csproj",
-              "RelativeDocumentMoniker": "Ecommerce.Application\\Ecommerce.Application.csproj",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Application\\Ecommerce.Application.csproj",
-              "RelativeToolTip": "Ecommerce.Application\\Ecommerce.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-10T14:10:05.119Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Ecommerce.Domain",
-              "DocumentMoniker": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Ecommerce.Domain.csproj",
-              "RelativeDocumentMoniker": "Ecommerce.Domain\\Ecommerce.Domain.csproj",
-              "ToolTip": "C:\\Users\\KannaBabu\\source\\repos\\Ecommerce\\Ecommerce.Domain\\Ecommerce.Domain.csproj",
-              "RelativeToolTip": "Ecommerce.Domain\\Ecommerce.Domain.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-11T13:38:05.165Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-11T14:06:26.63Z"
             }
           ]
         }
